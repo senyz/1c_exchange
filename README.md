@@ -5,7 +5,7 @@
 
 <h4>Установка.</h4>
 
-<p>Содержимое копируется в паку <strong>manager/1c_exchange</strong></p>
+<p>Содержимое копируется в папку <strong>manager/1c_exchange</strong></p>
 <p>Устанавливается модуль 1c_exchange с кодом</p>
 <code>
 include_once(MODX_BASE_PATH.'manager/1c_exchange/module/module.1c_exchange.php');
